@@ -49,4 +49,4 @@ dialogues/
 
 | 시리즈 | 내용 | 상태 |
 |---|---|---|
-| [『Między wierszami』 — 행간에서](series2_miedzy_wierszami/README.md) | 2015~2018 바르샤바, 탐사보도 기자와 독서모임 로맨스. 4부 × 15화 × 150턴, B1→C1 | 기획 완료, 집필 예정 |
+| [『Między wierszami』 — 행간에서](series2_miedzy_wierszami/README.md) | 2015~2026 바르샤바, 탐사보도 기자와 독서모임. 7부 × 15화 × 150턴 (105화), B1→C1+ | 기획 완료, 집필 예정 |
