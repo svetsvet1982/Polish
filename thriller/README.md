@@ -25,6 +25,10 @@
 | 🇫🇷 프랑스어 | *Ingérences* (개입) | 파리, 안시, 마르세유, 사헬 | DGSI 수사관 카미유 루셀 | [fr/01_시리즈_바이블.md](fr/01_시리즈_바이블.md) |
 | 🇩🇪 독일어 | *Der Maulwurf* (두더지) | 베를린, 뮌헨, 발트해 | BND 분석관 레나 브란트 | [de/01_시리즈_바이블.md](de/01_시리즈_바이블.md) |
 
+## 다운로드
+
+언어별 기획서(시리즈 바이블 + 공통 집필 가이드)를 한 파일로 묶은 PDF·Word 파일은 [download/](download/) 폴더에 있다. 기획서를 고친 뒤에는 `python3 download/make_pdf.py && node download/render.js`로 다시 만든다.
+
 ## 문서 구성
 
 | 파일 | 내용 |
